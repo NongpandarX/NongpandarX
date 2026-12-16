@@ -41,7 +41,7 @@ Mostly building backend services and web apps with **Spring Boot**, **Laravel**,
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=NongpandarX&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NongpandarX&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NongpandarX&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&exclude_repo=Network-Portfolio&hide=rich%20text%20format&langs_count=6" alt="Top Languages" />
 </p>
 
 ---
